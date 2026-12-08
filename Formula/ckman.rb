@@ -1,25 +1,25 @@
 class Ckman < Formula
   desc "ckman: CanoKey management CLI"
   homepage "https://github.com/canokeys/canokey-manager"
-  version "0.2.3"
+  version "0.2.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/canokeys/canokey-manager/releases/download/v0.2.3/ckman-aarch64-apple-darwin.tar.xz"
-      sha256 "573612627789c9516c19c7cef2169743e296c242f98f726b61c810aeab084a6c"
+      url "https://github.com/canokeys/canokey-manager/releases/download/v0.2.4/ckman-aarch64-apple-darwin.tar.xz"
+      sha256 "9ca8935c31f150c90e2a1390442e174e9878f93dd633bcb7fe6a7e7f02a0f7bf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/canokeys/canokey-manager/releases/download/v0.2.3/ckman-x86_64-apple-darwin.tar.xz"
-      sha256 "3bdc3ead3adab3893de2f635253adc75ee1cc6c00092b040c4c49fb9d18a16f9"
+      url "https://github.com/canokeys/canokey-manager/releases/download/v0.2.4/ckman-x86_64-apple-darwin.tar.xz"
+      sha256 "fddd73a54d65b6440ce93a3cbb332a9cff410a16060849f45d455bec523f638a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/canokeys/canokey-manager/releases/download/v0.2.3/ckman-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "c3ace451826cb37a9cf430bf95bbd98c3acd74ea037e8d7cd37301079f1c8f43"
+      url "https://github.com/canokeys/canokey-manager/releases/download/v0.2.4/ckman-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "059302d35f20e3074e82ba86807c526d7e888308d91f869294aa80855ffd1375"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/canokeys/canokey-manager/releases/download/v0.2.3/ckman-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "949b6f1d22665729261fa3873b98e36fd72bce20c55d87715491a34ce950b7fc"
+      url "https://github.com/canokeys/canokey-manager/releases/download/v0.2.4/ckman-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6768d7e2900aa72bfa20984cc077dd796423330968da2b92abfcbcc33ec5bb64"
     end
   end
   license "Apache-2.0"
